@@ -20,6 +20,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [MikroTik Playbook: field-tested RouterOS guides](https://github.com/m-abukwaik/mikrotik-playbook)
 - ✅ [Meraki Playbook: field-tested Cisco Meraki guides](https://github.com/m-abukwaik/meraki-playbook)
 - ✅ [IT Department from Zero: a practical playbook](https://github.com/m-abukwaik/it-department-from-zero)
+- ✅ [Paperless HR e-Forms: zero-cost approval system (CEO Award)](https://github.com/m-abukwaik/hr-eforms-paperless-workflow)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
