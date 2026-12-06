@@ -7,7 +7,7 @@ Currently at Fisia Italimpianti (Webuild Group), where I built the entire IT dep
 - Networking: Cisco, Cisco Meraki, MikroTik, DrayTek, UniFi
 - Microsoft 365, Windows Server, Active Directory
 - Security: awareness training, phishing simulation, BitLocker
-- IT Service Management: ITIL (DITS, ITSMv5)
+- IT Service Management: ITIL (DITS, ITSM)
 - AI in operations: CPMAI
 
 ## Certifications
