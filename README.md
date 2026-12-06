@@ -1,7 +1,7 @@
 # Hi, I'm Mohammed ABUKWAIK 👋
 IT Infrastructure & Operations Manager with 17+ years of experience designing, building and running IT across multi-site operations.
 
-Currently at Fisia Italimpianti, where I built the entire IT department from scratch across four locations: offices, a remote project site and a camp.
+Currently at Fisia Italimpianti (Webuild Group), where I built the entire IT department from scratch across four locations: offices, a remote project site and a camp.
 
 ## What I work with
 - Networking: Cisco, Cisco Meraki, MikroTik, DrayTek, UniFi
