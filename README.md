@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mohammed ABUKWAIK 👋
+IT Infrastructure & Operations Manager with 17+ years of experience designing, building and running IT across multi-site operations.
 
-<!--
-**m-abukwaik/m-abukwaik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently at Fisia Italimpianti, where I built the entire IT department from scratch across four locations: offices, a remote project site and a camp.
 
-Here are some ideas to get you started:
+## What I work with
+- Networking: Cisco, Cisco Meraki, MikroTik, DrayTek, UniFi
+- Microsoft 365, Windows Server, Active Directory
+- Security: awareness training, phishing simulation, BitLocker
+- IT Service Management: ITIL (DITS, ITSMv5)
+- AI in operations: CPMAI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+CCNA · MCSE · MCSA · MCP · ITILv5 · CPMAI
+
+## On this profile
+Real-world guides, scripts and playbooks from the field. Coming soon:
+- Fixing Windows 11 laptops with a 100 MB EFI partition (no re-install)
+- Network config templates (MikroTik / Meraki)
+- Building an IT department from zero: a practical playbook
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/m-abukwaik)
