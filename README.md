@@ -15,7 +15,7 @@ CCNA · MCSE · MCSA · MCP · ITIL · CPMAI
 
 ## On this profile
 Real-world guides, scripts and playbooks from the field. Coming soon:
-- Fixing Windows 11 laptops with a 100 MB EFI partition (no re-install)
+- ✅ [Fixing Windows 11 laptops with a 100 MB EFI partition (no reinstall)](https://github.com/m-abukwaik/windows11-efi-partition-fix)
 - Network config templates (MikroTik / Meraki)
 - Building an IT department from zero: a practical playbook
 
