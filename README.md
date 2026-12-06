@@ -19,7 +19,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [Lenovo ThinkPad E14/E16: keyboard not working after SSD replacement or Windows update](https://github.com/m-abukwaik/thinkpad-keyboard-not-working-fix)
 - ✅ [MikroTik Playbook: field-tested RouterOS guides](https://github.com/m-abukwaik/mikrotik-playbook)
 - ✅ [Meraki Playbook: field-tested Cisco Meraki guides](https://github.com/m-abukwaik/meraki-playbook)
-- Building an IT department from zero: a practical playbook
+- ✅ [IT Department from Zero: a practical playbook](https://github.com/m-abukwaik/it-department-from-zero)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
