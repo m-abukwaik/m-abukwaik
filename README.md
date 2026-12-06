@@ -11,7 +11,7 @@ Currently at Fisia Italimpianti (Webuild Group), where I built the entire IT dep
 - AI in operations: CPMAI
 
 ## Certifications
-CCNA · MCSE · MCSA · MCP · ITILv5 · CPMAI
+CCNA · MCSE · MCSA · MCP · ITIL (v5) · CPMAI
 
 ## On this profile
 Real-world guides, scripts and playbooks from the field. Coming soon:
