@@ -25,6 +25,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [BioTime Server Migration: reconnect fingerprint devices across sites](https://github.com/m-abukwaik/biotime-server-migration)
 - ✅ [IMAP / Roundcube to Microsoft 365: email migration guide](https://github.com/m-abukwaik/imap-to-microsoft-365-migration)
 - ✅ [KnowBe4 Security Awareness Rollout: a phased approach](https://github.com/m-abukwaik/knowbe4-security-awareness-rollout)
+- ✅ [Hirschmann switch restore: clone a peer's config after a factory reset](https://github.com/m-abukwaik/hirschmann-switch-config-restore)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
