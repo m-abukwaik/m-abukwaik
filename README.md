@@ -27,6 +27,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [KnowBe4 Security Awareness Rollout: a phased approach](https://github.com/m-abukwaik/knowbe4-security-awareness-rollout)
 - ✅ [Hirschmann switch restore: clone a peer's config after a factory reset](https://github.com/m-abukwaik/hirschmann-switch-config-restore)
 - ✅ [NetCalc Pro: IPv4 subnet, VLSM and ACL toolkit](https://github.com/m-abukwaik/netcalc-pro)
+- ✅ [One USB for everything: bootable Windows 11 + storage](https://github.com/m-abukwaik/windows11-usb-boot-plus-storage)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
