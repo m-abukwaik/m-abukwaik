@@ -22,6 +22,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [IT Department from Zero: a practical playbook](https://github.com/m-abukwaik/it-department-from-zero)
 - ✅ [Paperless HR e-Forms: zero-cost approval system (CEO Award)](https://github.com/m-abukwaik/hr-eforms-paperless-workflow)
 - ✅ [Leave Request Automation: Forms + Power Automate + Entra ID](https://github.com/m-abukwaik/leave-request-power-automate)
+- ✅ [BioTime Server Migration: reconnect fingerprint devices across sites](https://github.com/m-abukwaik/biotime-server-migration)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
