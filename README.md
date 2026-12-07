@@ -40,7 +40,7 @@ I built a complete IT department from scratch, and I document what I learn from 
 - AI in operations: CPMAI
 
 ## 🎓 Certifications
-CCNA · MCSE · MCSA · MCP · ITIL Foundation (v5) · CPMAI
+CCNA · MCSE · MCSA · MCP · ITIL · CPMAI
 
 ## 🤝 Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
