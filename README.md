@@ -28,6 +28,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [Hirschmann switch restore: clone a peer's config after a factory reset](https://github.com/m-abukwaik/hirschmann-switch-config-restore)
 - ✅ [NetCalc Pro: IPv4 subnet, VLSM and ACL toolkit](https://github.com/m-abukwaik/netcalc-pro)
 - ✅ [One USB for everything: bootable Windows 11 + storage](https://github.com/m-abukwaik/windows11-usb-boot-plus-storage)
+- ✅ [USA Explorer: interactive map of the 50 states (explore, compare, quiz)](https://github.com/m-abukwaik/usa-explorer)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
