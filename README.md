@@ -26,6 +26,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [IMAP / Roundcube to Microsoft 365: email migration guide](https://github.com/m-abukwaik/imap-to-microsoft-365-migration)
 - ✅ [KnowBe4 Security Awareness Rollout: a phased approach](https://github.com/m-abukwaik/knowbe4-security-awareness-rollout)
 - ✅ [Hirschmann switch restore: clone a peer's config after a factory reset](https://github.com/m-abukwaik/hirschmann-switch-config-restore)
+- ✅ [NetCalc Pro: IPv4 subnet, VLSM and ACL toolkit (live demo)](https://m-abukwaik.github.io/netcalc-pro/)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
