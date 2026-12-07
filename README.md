@@ -23,6 +23,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [Paperless HR e-Forms: zero-cost approval system (CEO Award)](https://github.com/m-abukwaik/hr-eforms-paperless-workflow)
 - ✅ [Leave Request Automation: Forms + Power Automate + Entra ID](https://github.com/m-abukwaik/leave-request-power-automate)
 - ✅ [BioTime Server Migration: reconnect fingerprint devices across sites](https://github.com/m-abukwaik/biotime-server-migration)
+- ✅ [IMAP / Roundcube to Microsoft 365: email migration guide](https://github.com/m-abukwaik/imap-to-microsoft-365-migration)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
