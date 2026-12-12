@@ -9,12 +9,13 @@ Currently at Fisia Italimpianti (Webuild Group), where I built the entire IT dep
 - Security: awareness training, phishing simulation, BitLocker
 - IT Service Management: ITIL (DITS, ITSM)
 - AI in operations: CPMAI
+- Storage & backup: Synology NAS, snapshots, Hyper Backup
 
 ## Certifications
 CCNA · MCSE · MCSA · MCP · ITIL · CPMAI
 
 ## On this profile
-Real-world guides, scripts and playbooks from the field. Coming soon:
+Real-world guides, scripts and playbooks from the field:
 - ✅ [Fixing Windows 11 laptops with a 100 MB EFI partition (no reinstall)](https://github.com/m-abukwaik/windows11-efi-partition-fix)
 - ✅ [Lenovo ThinkPad E14/E16: keyboard not working after SSD replacement or Windows update](https://github.com/m-abukwaik/thinkpad-keyboard-not-working-fix)
 - ✅ [MikroTik Playbook: field-tested RouterOS guides](https://github.com/m-abukwaik/mikrotik-playbook)
@@ -29,6 +30,7 @@ Real-world guides, scripts and playbooks from the field. Coming soon:
 - ✅ [NetCalc Pro: IPv4 subnet, VLSM and ACL toolkit](https://github.com/m-abukwaik/netcalc-pro)
 - ✅ [One USB for everything: bootable Windows 11 + storage](https://github.com/m-abukwaik/windows11-usb-boot-plus-storage)
 - ✅ [USA Explorer: interactive map of the 50 states (explore, compare, quiz)](https://github.com/m-abukwaik/usa-explorer)
+- ✅ [Synology NAS Guide: from zero to secure backup and recovery](https://github.com/m-abukwaik/synology-nas-guide)
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/m-abukwaik)
